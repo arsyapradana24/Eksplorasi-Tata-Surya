@@ -4,7 +4,7 @@ Platform pembelajaran interaktif untuk memahami sistem planet kita dengan visual
 
 ## Fitur Utama
 
-### 🪐 Simulasi 3D Interaktif
+### Simulasi 3D Interaktif
 - 8 planet dengan orbit yang akurat
 - Matahari dengan efek cahaya
 - Sabuk asteroid antara Mars dan Jupiter
@@ -12,18 +12,18 @@ Platform pembelajaran interaktif untuk memahami sistem planet kita dengan visual
 - Kontrol kecepatan orbit dan skala planet
 - Texture 8K/4K untuk semua planet
 
-### 📋 Planet Cards dengan 3D Rendering
+### Planet Cards dengan 3D Rendering
 - 9 cards (Matahari + 8 planet)
 - Setiap card memiliki rendering 3D independen
 - Rotasi real-time untuk setiap planet
 - Modal detail dengan planet 3D yang lebih besar
 
-### 🎯 Konten Edukatif
+### Konten Edukatif
 - Informasi lengkap untuk setiap planet
 - Fakta menarik tentang tata surya
 - Statistik dan data akurat
 
-### 🏷️ Fitur Tambahan
+### Fitur Tambahan
 - Label planet yang dapat di-toggle
 - Smooth camera transitions
 - Panel informasi dinamis
